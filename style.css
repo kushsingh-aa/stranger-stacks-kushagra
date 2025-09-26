@@ -1,0 +1,20 @@
+*{
+    magin:0;
+    padding:0;
+}
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: aqua;
+    font-size: medium;
+    color: black;
+    text-align: center;
+}
+.navbar{
+    position:fixed;
+    background-color: aquamarine;
+    padding: 16px 0;
+    border border-bottom: 1px solid  #eee;
+}
+.nav-container{
+    max-width: 1000px;
+}
